@@ -1,5 +1,5 @@
 # Runtime dependencies, including transitive packages, pinned for repeatable builds.
-Django==6.1.1
+Django==6.1.4
 Pillow==12.3.0
 psycopg[binary]==3.3.6
 sorl-thumbnail==13.1.0
